@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speech Text Reader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Peech text reader</h1>
+        <p class="subtitle">Type or paste text and have it read aloud</p>
+
+        <textarea class="text-input" placeholder="Enter text to be read.."></textarea>
+
+        <div class="controls">
+            <select class="voice-select">
+                <option value="">Loading Voices...</option>
+            </select>
+        </div>
+
+        <div class="rate-pitch">
+            <div class="slider-container">
+                <div class="slider-label">
+                    <span>RATE:</span>
+                    <span id="rate-value">1.0</span>
+                </div>
+                <input type="range" class="slider" id="rate" min="0.5" max="2" step="0.1" value="1">
+            </div>
+            <div class="slider-container">
+                <div class="slider-label">
+                    <span>PITCH:</span>
+                    <span id="pitch-value">1.0</span>
+                </~div>
+                <input type="range" class="slider" id="pitch" min="0.5" max="2" step="0.1" value="1">
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button class="btn speak-btn" id="speak">Speak</button>
+            <button class="btn pause-btn" id="pause">Pause</button>
+            <button class="btn resume-btn" id="resume">Resume</button>
+            <button class="btn stop-btn" id="stop">Stop</button>
+        </div>
+        <div class="status" id="status">Ready To speak</div>
+
+        <div class="sample-texts">
+            <h3>Try Sample Text</h3>
+            <div class="sample-buttons">
+                <button class="sample-btn" data-text="Hello! Welcome to the Speech Text Reader application.">Greeting</button>
+                <button class="sample-btn" data-text="The quick brown fox jumps over the lazy dog.">Pangram</button>
+                <button class="sample-btn" data-text="This text-to-speech application is built with HTML, CSS, and JavaScript.">About</button>
+                <button class="sample-btn" data-text="You can adjust the voice, rate, and pitch to customize your listening experience.">Instructions</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

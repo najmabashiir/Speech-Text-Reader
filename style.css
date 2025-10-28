@@ -1,0 +1,224 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #301251 0%, #0f3679 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            max-width: 600px;
+            padding: 30px;
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #666;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .text-input {
+            width: 100%;
+            min-height: 150px;
+            padding: 15px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            resize: vertical;
+            margin-bottom: 20px;
+            transition: border-color 0.3s;
+        }
+        
+        .text-input:focus {
+            outline: none;
+            border-color: #6a11cb;
+        }
+        
+        .controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+        
+        .voice-select {
+            flex: 1;
+            min-width: 200px;
+            padding: 10px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            background-color: white;
+        }
+        
+        .rate-pitch {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+        
+        .slider-container {
+            flex: 1;
+        }
+        
+        .slider-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+        
+        .slider {
+            width: 100%;
+            height: 8px;
+            border-radius: 5px;
+            background: #ddd;
+            outline: none;
+            -webkit-appearance: none;
+        }
+        
+        .slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #6a11cb;
+            cursor: pointer;
+        }
+        
+        .buttons {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .btn {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .speak-btn {
+            background-color: #35115c;
+            color: white;
+        }
+        
+        .speak-btn:hover {
+            background-color: #5a0db3;
+        }
+        
+        .pause-btn {
+            background-color: #855207;
+            color: white;
+        }
+        
+        .pause-btn:hover {
+            background-color: #e68900;
+        }
+        
+        .resume-btn {
+            background-color: #276a2a;
+            color: white;
+        }
+        
+        .resume-btn:hover {
+            background-color: #449d48;
+        }
+        
+        .stop-btn {
+            background-color: #60231f;
+            color: white;
+        }
+        
+        .stop-btn:hover {
+            background-color: #e53935;
+        }
+        
+        .status {
+            background-color: #13284a;
+            color: white;
+            margin-top: 20px;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 500;
+        }
+        
+        .status.speaking {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+        }
+        
+        .status.paused {
+            background-color: #fff3e0;
+            color: #ef6c00;
+        }
+        
+        .status.stopped {
+            background-color: #ffebee;
+            color: #c62828;
+        }
+        
+        .sample-texts {
+            margin-top: 25px;
+        }
+        
+        .sample-texts h3 {
+            margin-bottom: 10px;
+            color: #444;
+        }
+        
+        .sample-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .sample-btn {
+            padding: 8px 15px;
+            background-color: #f0f0f0;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .sample-btn:hover {
+            background-color: #e0e0e0;
+        }
+        
+        @media (max-width: 500px) {
+            .container {
+                padding: 20px;
+            }
+            
+            .rate-pitch {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .buttons {
+                flex-direction: column;
+            }
+        }
